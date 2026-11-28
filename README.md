@@ -11,12 +11,12 @@
   <img alt="EKS AKS GKE" src="https://img.shields.io/badge/EKS%20%C2%B7%20AKS%20%C2%B7%20GKE-endpoints-444">
   <img alt="Real attacks" src="https://img.shields.io/badge/Real-2025%20attacks-444">
   <img alt="Read-only checks" src="https://img.shields.io/badge/Read--only-checks-2a2a2a">
-  <a href="OPENPLANE_TEMPLATE_LINK"><img alt="Get the bot" src="https://img.shields.io/badge/Get%20the%20bot-x.ai-444"></a>
+  <a href="https://x.ai/bot/6JbROrRFa6BcTBF27xR5O"><img alt="Get the bot" src="https://img.shields.io/badge/Get%20the%20bot-x.ai-444"></a>
 </p>
 
 ## Overview
 
-OpenPlane is a Grok Bot for security and platform teams. Every day it answers one question: can someone on the internet reach your container or cluster controls, and would they get in without a login? It checks the Docker API, the Kubernetes API and its anonymous access, kubelets, etcd, the Kubernetes Dashboard, the ingress-nginx admission webhook, container registries, EKS, AKS and GKE endpoint settings, and firewall rules. It's only a bot, with no app or engine. This repo is the recipe: open the [Bot template link](OPENPLANE_TEMPLATE_LINK), or create the bot by hand from [`template/openplane-template.json`](template/openplane-template.json).
+OpenPlane is a Grok Bot for security and platform teams. Every day it answers one question: can someone on the internet reach your container or cluster controls, and would they get in without a login? It checks the Docker API, the Kubernetes API and its anonymous access, kubelets, etcd, the Kubernetes Dashboard, the ingress-nginx admission webhook, container registries, EKS, AKS and GKE endpoint settings, and firewall rules. It's only a bot, with no app or engine. This repo is the recipe: open the [Bot template link](https://x.ai/bot/6JbROrRFa6BcTBF27xR5O), or create the bot by hand from [`template/openplane-template.json`](template/openplane-template.json).
 
 Why it matters now:
 
@@ -79,7 +79,7 @@ You need a Grok Bot account. Nothing to install or clone. Read-only cloud creden
 
 ### 1. Get the bot
 
-Open the [OpenPlane Bot template](OPENPLANE_TEMPLATE_LINK). The getting-started skill runs on the first chat.
+Open the [OpenPlane Bot template](https://x.ai/bot/6JbROrRFa6BcTBF27xR5O). The getting-started skill runs on the first chat.
 
 ### 2. Name your targets
 
