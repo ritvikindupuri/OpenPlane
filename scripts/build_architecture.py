@@ -1,4 +1,4 @@
-"""Draw assets/architecture.svg and render assets/architecture.png (needs rsvg-convert)."""
+"""Draw assets/architecture.svg and render assets/architecture-v2.png (needs rsvg-convert)."""
 
 import os
 import subprocess
@@ -89,5 +89,5 @@ if __name__ == "__main__":
     svg = os.path.join(ROOT, "assets", "architecture.svg")
     with open(svg, "w") as fh:
         fh.write(build())
-    subprocess.run(["rsvg-convert", "-w", "3000", svg, "-o", os.path.join(ROOT, "assets", "architecture.png")], check=True)
-    print("wrote assets/architecture.svg and assets/architecture.png")
+    subprocess.run(["rsvg-convert", "-w", "3000", svg, "-o", os.path.join(ROOT, "assets", "architecture-v2.png")], check=True)
+    print("wrote assets/architecture.svg and assets/architecture-v2.png")

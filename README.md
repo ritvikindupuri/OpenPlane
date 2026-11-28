@@ -51,7 +51,7 @@ Why it matters now:
 ## System architecture
 
 <p align="center">
-  <img src="assets/architecture.png" alt="How OpenPlane works" width="900">
+  <img src="assets/architecture-v2.png" alt="How OpenPlane works" width="900">
 </p>
 
 1. **You** name the addresses, clusters and cloud accounts your organization owns, and approve fixes one at a time.
@@ -118,7 +118,7 @@ After editing a skill, rebuild the JSON with `python3 scripts/build_template.py`
 | `scripts/build_template.py` | Rebuilds the template JSON from the Markdown. |
 | `scripts/build_architecture.py` | Draws the figure above. |
 | `assets/icon.png` | The OpenPlane bot icon: a teal cloud. |
-| `assets/architecture.svg`, `assets/architecture.png` | The figure above. |
+| `assets/architecture.svg`, `assets/architecture-v2.png` | The figure above. |
 
 ## Usage guide
 
