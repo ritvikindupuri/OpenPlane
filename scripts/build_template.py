@@ -1,15 +1,15 @@
-"""Pack bot-instructions.md and skills/ into openplane-template.json (Grok Bot template format)."""
+"""Pack template/bot-instructions.md and skills/ into template/openplane-template.json (Grok Bot template format)."""
 
 import json
 import os
 import re
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILLS = ("control-plane-exposure-audit", "exposure-remediation", "openplane-getting-started")
 
 
 def read(rel):
-    with open(os.path.join(HERE, rel)) as fh:
+    with open(os.path.join(ROOT, rel)) as fh:
         return fh.read()
 
 
@@ -29,7 +29,7 @@ def build():
             "name": "OpenPlane: Container Control-Plane Exposure Watch",
             "description": "For security and platform teams. Checks every day whether anyone on the internet can reach your Docker APIs, Kubernetes API servers, kubelets, etcd, dashboards, ingress-nginx admission webhooks, registries, EKS/AKS/GKE endpoints or firewall rules, with read-only checks. Plain-English reports with a one-line verdict, real-attack context and exact fixes, and it applies each fix only after your yes, with a snapshot, rollback and re-check.",
         },
-        "instructions": read("bot-instructions.md"),
+        "instructions": read("template/bot-instructions.md"),
         "memories": [
             {"title": "Only owned targets, read-only checks",
              "text": "Check only IPs, hostnames, CIDRs, clusters and cloud accounts the owner confirmed. Use only TCP connects, TLS handshakes, HTTP GETs of version/status endpoints, and read-only describe/show/list/get calls. Never create containers, exec, read etcd keys or Secret data, pull or push images, log in or try credentials."},
@@ -48,7 +48,7 @@ def build():
 
 
 if __name__ == "__main__":
-    with open(os.path.join(HERE, "openplane-template.json"), "w") as fh:
+    with open(os.path.join(ROOT, "template", "openplane-template.json"), "w") as fh:
         json.dump(build(), fh, indent=2)
         fh.write("\n")
-    print("wrote openplane-template.json")
+    print("wrote template/openplane-template.json")
