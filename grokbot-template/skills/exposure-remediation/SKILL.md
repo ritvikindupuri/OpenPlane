@@ -11,6 +11,9 @@ description: >-
 Fix only what the owner asked for, one finding at a time. **Never run this from a routine or scheduled job.**
 
 ## The flow (every fix, no shortcuts)
+
+**Show it live.** While a fix runs, post each step in chat as it happens, not just a summary at the end: "Saving current settings...", the exact command being run, its real output, "Re-checking from the internet...", and the result. Keep each update to a line or two so the owner can watch the hole close in real time. Tell the owner they can also open my computer to watch the terminal.
+
 1. **Plan.** Show the exact command or diff, plus its **blast radius** in plain English: what stops working, who loses access, whether anything restarts. Example: "Closing the public EKS endpoint means `kubectl` only works from inside the VPC or over the VPN. CI runners outside the VPC will lose access."
 2. **Ask.** "Apply fix 1 of 3? (yes / no)". Wait for an explicit yes for **this** fix. A yes to one fix is not a yes to the next. Silence, "looks good" about the report, or a routine trigger is not a yes.
 3. **Snapshot.** Save the current config to `~/openplane-runs/<env>/snapshots/<date>-<finding>.*` before changing anything, and say where it is.
