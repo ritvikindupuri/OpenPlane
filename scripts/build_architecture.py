@@ -33,7 +33,9 @@ def person(x, y):
 
 
 def bot(x, y):
-    return f'<g transform="translate({x-16} {y-16}) scale(0.5)">{LOGO}</g>'
+    import base64
+    b = base64.b64encode(open(os.path.join(ROOT, "assets", "icon.png"), "rb").read()).decode()
+    return f'<image x="{x-20}" y="{y-20}" width="40" height="40" href="data:image/png;base64,{b}"/>'
 
 
 def term(x, y):

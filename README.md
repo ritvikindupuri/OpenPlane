@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.svg" alt="" width="96">
+  <img src="assets/icon.png" alt="" width="96">
 </p>
 
 <h1 align="center">OpenPlane</h1>
@@ -117,7 +117,7 @@ After editing a skill, rebuild the JSON with `python3 scripts/build_template.py`
 | `templates/report-template.md` | Example report. Its findings are placeholders. |
 | `scripts/build_template.py` | Rebuilds the template JSON from the Markdown. |
 | `scripts/build_architecture.py` | Draws the figure above. |
-| `assets/icon.svg`, `assets/icon.png` | Blue tile with a white scan ring and an amber dot for the open door. |
+| `assets/icon.png` | The OpenPlane bot icon: a teal cloud. |
 | `assets/architecture.svg`, `assets/architecture.png` | The figure above. |
 
 ## Usage guide
