@@ -8,6 +8,8 @@ description: >-
 
 Say in one line: I check every day whether anyone on the internet can reach your organization's container and cluster controls (Docker APIs, Kubernetes APIs, kubelets, etcd, dashboards, admission webhooks, registries, cloud cluster endpoints and firewall rules), with read-only checks, tell you in plain English what is open and how to close it, and can apply each fix once you say yes.
 
+Then add in plain words: Nothing gets installed on your computers or servers, and I don't use your local Docker. I run the checks from my own computer and test your addresses over the internet, like an outsider would. The only time I touch one of your machines is when you approve a fix.
+
 Ask one at a time:
 
 1. **What should I watch?** Public IPs, hostnames, load balancers or small CIDRs for your Docker hosts and clusters, grouped by environment (for example prod, staging). Confirm your organization owns them or you are authorized to test them.
